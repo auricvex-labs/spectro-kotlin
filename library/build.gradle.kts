@@ -63,7 +63,7 @@ mavenPublishing {
         description = "Modern, modular observability helpers for Kotlin/Android — traces, " +
             "metrics, and logs via OTLP, behind one-call initialization."
         inceptionYear = "2026"
-        url = "https://github.com/auricvex/spectro-kotlin"
+        url = "https://github.com/auricvex-labs/spectro-kotlin"
         licenses {
             license {
                 name = "The Apache License, Version 2.0"
@@ -84,9 +84,9 @@ mavenPublishing {
             }
         }
         scm {
-            url = "https://github.com/auricvex/spectro-kotlin"
-            connection = "scm:git:git://github.com/auricvex/spectro-kotlin.git"
-            developerConnection = "scm:git:ssh://git@github.com/auricvex/spectro-kotlin.git"
+            url = "https://github.com/auricvex-labs/spectro-kotlin"
+            connection = "scm:git:git://github.com/auricvex-labs/spectro-kotlin.git"
+            developerConnection = "scm:git:ssh://git@github.com/auricvex-labs/spectro-kotlin.git"
         }
     }
     // Maven Central (manual release): publishToMavenCentral() uploads a

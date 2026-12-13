@@ -1352,7 +1352,7 @@ Test files (under `library/src/test/` and `src/androidTest/`):
 Every code claim in this spec traces to one of these. Anything not listed
 here was not verified and is marked UNVERIFIED or TBC in the body.
 
-**spectro-kotlin repo** (`auricvex/spectro-kotlin`, main
+**spectro-kotlin repo** (`auricvex-labs/spectro-kotlin`, main
 `31c2dbb`, verified 2026-12-11, read-only):
 
 - `library/src/main/kotlin/tech/auricvex/spectro/Config.kt` — `SpectroConfig`
