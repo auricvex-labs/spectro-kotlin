@@ -52,7 +52,7 @@ configurations.configureEach {
             "com.fasterxml.jackson.core:jackson-databind:2.22.3",
             "com.fasterxml.jackson.dataformat:jackson-dataformat-xml:2.22.3",
             "com.fasterxml.jackson.module:jackson-module-kotlin:2.22.3",
-            "com.fasterxml.jackson:jackson-bom:2.22.3",
+            "com.fasterxml.jackson:jackson-bom:2.23.0",
         )
     }
 }
