@@ -1443,7 +1443,7 @@ drop); the exact cap applied to a parsed `Retry-After` (likely 600 s);
 whether `compress("gzip")` is a no-op with a plugin-less custom client
 (no longer load-bearing — relay mode uses the default client).
 
-**Rust relay spec** (`docs/spectro-relay-spec.md` in `auricvex/spectro`,
+**Rust relay spec** (`docs/spectro-relay-spec.md` in `auricvex-labs/spectro`,
 997 lines, draft for Ade's review):
 
 - §3.3 (lines 295–326) — limits: 1 MiB body, 2,000 spans/logs, 60/min
