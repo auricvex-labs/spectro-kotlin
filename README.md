@@ -2,7 +2,7 @@
 
 Modern, modular observability helpers for Kotlin/Android — traces, metrics, and logs via OTLP, behind one-call initialization.
 
-This is the Kotlin/Android port of [spectro](https://github.com/auricvex/spectro) (Rust) 0.2.0: same ideas, same defaults, same redaction and sampling rules, on the [OpenTelemetry Kotlin SDK 0.11.0](https://opentelemetry.io/docs/languages/kotlin/) (pinned exactly). Android-only — not KMP, not UniFFI.
+This is the Kotlin/Android port of [spectro](https://github.com/auricvex-labs/spectro) (Rust) 0.2.0: same ideas, same defaults, same redaction and sampling rules, on the [OpenTelemetry Kotlin SDK 0.11.0](https://opentelemetry.io/docs/languages/kotlin/) (pinned exactly). Android-only — not KMP, not UniFFI.
 
 ## Quickstart
 

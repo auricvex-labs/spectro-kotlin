@@ -80,7 +80,7 @@ for the Kotlin API surface.
 ## [0.1.0] - 2026-12-10
 
 The spectro v1.0 scope, as 0.1.0 — a pure-Kotlin Android port of
-[spectro](https://github.com/auricvex/spectro) (Rust) 0.2.0, on the
+[spectro](https://github.com/auricvex-labs/spectro) (Rust) 0.2.0, on the
 OpenTelemetry Kotlin SDK 0.11.0 (pinned exactly).
 
 ### Added
